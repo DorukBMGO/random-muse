@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09090b" />
+    <title>Random Muse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Random Muse home">
+          <span class="brand-mark">R</span>
+          <span>Random Muse</span>
+        </a>
+        <button class="icon-button" id="themeButton" aria-label="Toggle theme" title="Toggle theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42"/><circle cx="12" cy="12" r="4"/></svg>
+        </button>
+      </header>
+
+      <section class="hero">
+        <div class="eyebrow"><span></span> AI idea engine</div>
+        <h1>Break the loop.<br /><em>Make something strange.</em></h1>
+        <p class="subtitle">A tiny creative machine for ideas you weren't looking for.</p>
+      </section>
+
+      <section class="generator" aria-label="Idea generator">
+        <div class="controls">
+          <label for="category">Category</label>
+          <div class="select-wrap">
+            <select id="category">
+              <option value="anything">Anything</option>
+              <option value="app">App idea</option>
+              <option value="writing">Writing prompt</option>
+              <option value="art">Art prompt</option>
+              <option value="challenge">Creative challenge</option>
+            </select>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </div>
+        </div>
+
+        <article class="idea-card" id="ideaCard" aria-live="polite">
+          <div class="idea-meta">
+            <span class="idea-number" id="ideaNumber">IDEA 001</span>
+            <button class="copy-button" id="copyButton" title="Copy idea">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <span id="copyLabel">Copy</span>
+            </button>
+          </div>
+          <h2 id="ideaTitle">An app that makes choosing lunch feel ceremonial.</h2>
+          <p id="ideaDescription">Add a mysterious 30-second ritual, one unexpected rule, and a tiny reward for every decision.</p>
+          <div class="tags" id="tags">
+            <span>Daily ritual</span>
+            <span>Delight</span>
+            <span>Mobile</span>
+          </div>
+        </article>
+
+        <button class="generate-button" id="generateButton">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.34 5.66M20 4v7h-7"/></svg>
+          Generate a random idea
+          <kbd>R</kbd>
+        </button>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
